@@ -81,7 +81,7 @@ Remember what we said, yeah, you can advance TinyMT by closing X menu (press B-X
 4) You may need to calibrate and adjust the Tiny Timeline several times to get a good alignment, so you should practice and do it in advance.
 
 ## Hit your frame, catch your perfect Ditto
-Wait until target frame is close, close the X menu and pause the game when target frame is close.
+Wait until target frame is close (~100-200 frames), close the X menu and pause the game.
 Click select/start until you reach your frame.
 Double check your frame number, current state and tiny seed again. Hold D-pad in correct direction and press A to make a turn. Here we go.  
 ![Imgur](http://i.imgur.com/tbIaXIr.png) => ![Imgur](http://i.imgur.com/AMuFLNs.png)
