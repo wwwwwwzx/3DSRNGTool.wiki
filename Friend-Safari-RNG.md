@@ -15,6 +15,7 @@ Here is the first HA shiny 6IVs Ditto in gen6.
 - Pokemon with Synchronize Ability as your party leader
 - Pokemon that can help you catch the Ditto with _**Imposter**_
 - Patience and luck for initial seed
+- Disable PSS communication
 
 - **Note**: Get some practice before you start a real run.
 
