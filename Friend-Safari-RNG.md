@@ -10,7 +10,7 @@ Here is the first HA shiny 6IVs Ditto in gen6.
 
 ## Requirements
 
-- 3DSRNGTool and PoeCalcNTR(G6)
+- 3DSRNGTool and PokeCalcNTR(G6)
 - A copy of X or Y with Ditto slot unlocked Friend Safari 
 - Pokemon with Synchronize Ability as your party leader
 - Pokemon that can help you catch the Ditto with _**Imposter**_
