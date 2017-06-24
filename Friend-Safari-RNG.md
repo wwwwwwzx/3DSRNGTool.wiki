@@ -59,7 +59,7 @@ Put your Tiny seeds in the 4 boxes on the left. (If your tool is still connected
 Click Select/Start button until you see the tiny changes (Oops the character closed her eyes LOL)    
 ![Imgur](http://i.imgur.com/v1VP3Hb.png) => ![Imgur](http://i.imgur.com/qW8P1Et.png)
 
-Put your frame number before change (738398 in my case) in the first box below, press `Create` on TTT. (You may not need the two rows of controls below in this case, keep them unchanged)  
+Put your frame number before change (738398 in my case, also keep the seed before change as starting point) in the first box below, press `Create` on TTT. (You may not need the two rows of controls below in this case, keep them unchanged)  
 
 Now you will see the TinyMT seeds will advance as TTT predicted.
 
@@ -74,7 +74,7 @@ The above procedure is telling you how to calibrate the timeline, but sometimes 
 ![Imgur](http://i.imgur.com/GcrvXwG.png)  
 For example, if our target frame is 1000000 but it is not yellow frame.  
 
-Remember what we said, yeah, you can advance TinyMT by closing X menu (press B-X repeatly) several times until you get a good frame. Each time advance by two, you can do the math~.
+Remember what I said, yeah, you can advance TinyMT by closing X menu (press B-X repeatly) several times until you get a good frame. Each time advance by two, you can do the math~.
 
 You need to recalibrate the timeline afterwards.
 
@@ -92,7 +92,7 @@ Wait until target frame is close (~100-200 frames), close the X menu and pause t
 
 Click select/start until you reach your frame.  
 
-Double check your frame number, current state and tiny seed again. 
+Double check your frame number, current seed/state and tiny seeds again. 
 
 Hold D-pad in correct direction and press A to make a turn. Here we go.  
 ![Imgur](http://i.imgur.com/tbIaXIr.png) => ![Imgur](http://i.imgur.com/AMuFLNs.png)
