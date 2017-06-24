@@ -2,7 +2,7 @@ Pokémon in Friend's Safari will have a chance of having their Hidden Ability if
 
 The shiny rate of Pokemon in the Friend Safari is around ~5/4096 without Shiny Charm (4 additional PID reroll) and ~7/4096 with Shiny Charm. **Bulbapedia wrong again.**
 
-Now RNG in XY Friend Safari is feasible. It's tricky but stable. This is the guide mainly for perfect Ditto. All the following mechanics and method are discovered by myself(@wwwwwwzx), Real96 helped me test this method. If you have a better way to adjust the timeline, please let me know. And I assume no responsibility if you don't get your frame. 
+Now RNGing in XY Friend Safari is feasible. It's tricky but stable. This is the guide mainly for perfect Ditto. You  can RNG other Pokemon with the same mindset. All the following mechanics and method are discovered by myself(@wwwwwwzx), @Real96 helped me test this method. If you have a better way to adjust the timeline, please let me know. And I assume **no responsibility** if you don't get your frame. 
 
 Here is the first HA shiny 6IVs Ditto in gen6.  
 
