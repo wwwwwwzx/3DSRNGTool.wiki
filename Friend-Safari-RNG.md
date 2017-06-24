@@ -10,7 +10,7 @@ Here is the first HA shiny 6IVs Ditto in gen6.
 
 ## Requirements
 
-- 3DSRNGTool（v0.9.0 or above, [nightly build](https://ci.appveyor.com/project/wwwwwwzx/3dsrngtool/branch/master/artifacts)） and PokeCalcNTR(G6)
+- 3DSRNGTool（v0.9.0 or above, [nightly build](https://ci.appveyor.com/project/wwwwwwzx/3dsrngtool/branch/master/artifacts)）and PokeCalcNTR(G6)
 - A copy of X or Y with Ditto slot unlocked Friend Safari 
 - Pokemon with Synchronize Ability as your party leader
 - Pokemon that can help you catch the Ditto with _**Imposter**_
@@ -58,7 +58,7 @@ Put your Tiny seeds in the 4 boxes on the left. (If your tool is still connected
 Click Select/Start button until you see the tiny changes (Oops the character closed her eyes LOL)    
 ![Imgur](http://i.imgur.com/v1VP3Hb.png) => ![Imgur](http://i.imgur.com/qW8P1Et.png)
 
-Put your frame number (738398) before change in the first box below, press `Create` on TTT. (You may not need the two lines below in this case, keep them unchanged)  
+Put your frame number before change (738398 in my case) in the first box below, press `Create` on TTT. (You may not need the two rows of controls below in this case, keep them unchanged)  
 
 Now you will see the TinyMT seeds will advance as TTT predicted.
 
@@ -71,8 +71,11 @@ Sometimes TinyMT will only advance by 1, that happens when character blink twice
 The above procedure is telling you how to calibrate the timeline, but sometimes this timeline won't trigger battle.  
 
 ![Imgur](http://i.imgur.com/GcrvXwG.png)  
-For example, if our target frame is 1000000 but it is not yellow frame.
+For example, if our target frame is 1000000 but it is not yellow frame.  
+
 Remember what we said, yeah, you can advance TinyMT by closing X menu (press B-X repeatly) several times until you get a good frame. Each time advance by two, you can do the math~.
+
+You need to recalibrate the timeline afterwards.
 
 # Important Information
 1) There will be a cooldown period right after battle, which will prevent you triggering next battle. _**Make two steps**_ before doing timeline stuff.
@@ -80,7 +83,7 @@ Remember what we said, yeah, you can advance TinyMT by closing X menu (press B-X
 ![Imgur](http://i.imgur.com/PBkrrp3.png?1)  
 ![Imgur](http://i.imgur.com/29ZdxbV.png?1)  
 3) To make sure, you'd better add 6 delays to target frame, that's real timing when battle begins.
-4) You may need to calibrate and adjust the Tiny Timeline several times to get a good alignment, so you should practice and do it in advance.
+4) You may need to calibrate and adjust the Tiny Timeline several times to get a good alignment, so you should practice more and do it in advance.
 
 ## Hit your frame, catch your perfect Ditto
 Wait until target frame is close (~100-200 frames), close the X menu and pause the game.  
