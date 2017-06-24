@@ -13,9 +13,9 @@ Here is the first HA shiny 6IVs Ditto in gen6.
 - 3DSRNGTool（v0.9.0 or above, [nightly build](https://ci.appveyor.com/project/wwwwwwzx/3dsrngtool/branch/master/artifacts)）and PokeCalcNTR(G6)
 - A copy of X or Y with Ditto slot unlocked Friend Safari 
 - Pokemon with Synchronize Ability as your party leader
+- Disable PSS communication
 - Pokemon that can help you catch the Ditto with _**Imposter**_
 - Patience and luck for initial seed
-- Disable PSS communication
 
 - **Note**: Get some practice before you start a real run.
 
