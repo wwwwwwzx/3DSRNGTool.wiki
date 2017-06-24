@@ -1,4 +1,4 @@
-Pokémon in Friend's Safari will have a chance of having their Hidden Ability if you and your FC friend have been on the PSS at the same time. And 3rd slot will be unlocked if you friend have been entered the Hall of Fame.  
+Pokémon in Friend's Safari will have a chance of having their Hidden Ability if you and your FC friend have been on the PSS at the same time. And 3rd slot will be unlocked if your friend have been entered the Hall of Fame.  
 
 The shiny rate of Pokemon in the Friend Safari is around ~5/4096 without Shiny Charm (4 additional PID reroll) and ~7/4096 with Shiny Charm. **Bulbapedia wrong again.**
 
