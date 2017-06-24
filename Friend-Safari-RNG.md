@@ -85,5 +85,7 @@ Wait until target frame is close (~100-200 frames), close the X menu and pause t
 
 Click select/start until you reach your frame.  
 
-Double check your frame number, current state and tiny seed again. Hold D-pad in correct direction and press A to make a turn. Here we go.  
+Double check your frame number, current state and tiny seed again. 
+
+Hold D-pad in correct direction and press A to make a turn. Here we go.  
 ![Imgur](http://i.imgur.com/tbIaXIr.png) => ![Imgur](http://i.imgur.com/AMuFLNs.png)
