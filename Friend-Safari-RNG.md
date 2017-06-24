@@ -10,7 +10,7 @@ Here is the first HA shiny 6IVs Ditto in gen6.
 
 ## Requirements
 
-- 3DSRNGTool and PokeCalcNTR(G6)
+- 3DSRNGTool（v0.9.0 or above, [nightly build](https://ci.appveyor.com/project/wwwwwwzx/3dsrngtool/branch/master/artifacts)） and PokeCalcNTR(G6)
 - A copy of X or Y with Ditto slot unlocked Friend Safari 
 - Pokemon with Synchronize Ability as your party leader
 - Pokemon that can help you catch the Ditto with _**Imposter**_
@@ -47,7 +47,7 @@ For example, if you make a turn at the tiny frame in the following picture. (Hol
 - If you make turns at one position, TinyMT will advance by 1 or 3 frames. Or you trigger the battle....
 
 ### How to calibrate the timeline
-Click the `Tiny Timeline Tool`(TTT) on the tool. Change the `Method` to `Friend Safari`. Open X menu to freeze the character strench, pause your game.
+Click the `Tiny Timeline Tool`(TTT) on the tool. Change the `Method` to `Friend Safari`. Open X menu to freeze the character stretch moves, pause your game.
 
 ![Imgur](http://i.imgur.com/HI9G0TF.png?1)
 
@@ -68,11 +68,12 @@ Sometimes TinyMT will only advance by 1, that happens when character blink twice
 ### How to adjust the TinyMT timeline
 
 The above procedure is telling you how to calibrate the timeline, but sometimes this timeline won't trigger battle.  
+
 ![Imgur](http://i.imgur.com/GcrvXwG.png)  
-for example if our target frame is 1000000 but it is not yellow frame.
+For example, if our target frame is 1000000 but it is not yellow frame.
 Remember what we said, yeah, you can advance TinyMT by closing X menu (press B-X repeatly) several times until you get a good frame. Each time advance by two, you can do the math~.
 
-## IMPORTANT Information
+# Important Information
 1) There will be a cooldown period right after battle, which will prevent you triggering next battle. _**Make two steps**_ before doing timeline stuff.
 2) If you are waiting at X menu, be sure to take account of the closing menu(2 frames shift) before hitting target frame. The following configuration is what I did.  
 ![Imgur](http://i.imgur.com/PBkrrp3.png?1)  
