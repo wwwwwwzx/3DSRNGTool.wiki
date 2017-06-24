@@ -1,0 +1,87 @@
+Pokémon in Friend's Safari will have a chance of having their Hidden Ability if you and your FC friend have been on the PSS at the same time. And 3rd slot will be unlocked if you friend have been entered the Hall of Fame.  
+
+The shiny rate of Pokemon in the Friend Safari is around ~5/4096 without Shiny Charm (4 additional PID reroll) and ~7/4096 with Shiny Charm. **Bulbapedia wrong again.**
+
+Now RNG in XY Friend Safari is feasible. It's tricky but stable. All the following mechanics and method are discovered by myself(@wwwwwwzx). If you have a better way to adjust the timeline, please let me know. And assumes no responsibility if you don't get your frame. 
+
+Here is the first HA shiny 6IVs Ditto in gen6.  
+
+![Imgur](http://i.imgur.com/iNeBEWz.png)
+
+## Requirements
+
+- 3DSRNGTool and PoeCalcNTR(G6)
+- A copy of X or Y with Ditto slot unlocked Friend Safari 
+- Pokemon with Synchronize Ability as your party leader
+- Pokemon that can help you catch the Ditto with _**Imposter**_
+- Patience and luck for initial seed
+
+- **Note**: Get some practice before you start a real run.
+
+## Overview
+1) Get a proper initial seed.
+2) Consume tons of frames during battle.
+3) Calibrate and adjust your Tiny Timeline until you can trigger the right encounter at that frame.
+4) Let the game follow the timeline and hit the frame.
+
+## Soft reset for a feasible initial seed
+
+Use `Friend Safari` Method in `Wild RNG` tab. Change `# of perfect IVs` in `filters` to 6. Choose your `Frame Range` you can wait.  
+
+Don't worry about the nature and encounter slot because every frame is hittable, we will do it later.  
+
+Keep soft-resetting until you get a good seed. (I know it's annoying to SR with NTR)  
+
+## Calibrate and Adjust the TinyMT timeline using TTT
+
+### Why we need this?
+Synchro, encounter slots, held item and triggering battle are all determined by TinyMT (one of Pseudorandom Number Generator). The frames we found in the main window are determined by MT. They are both evolving in time. If we want to hit that desired frame, we have to align these two time-based RNG systems.
+
+For example, if you make a turn at the tiny frame in the following picture. (Hold D-pad in the direction you are not looking at and press A), you will **surely trigger** the encounter of Pokemon in encounter **slot 3** with **synchroed** nature. This tiny frame will exist between main RNG frame 867164 and 867384 shown in the PokeCalcNTR. 
+![Imgur](http://i.imgur.com/e1rnVhj.png)
+
+### How does TinyMT Change inside Friend Safari?
+- When X menu is opened, the TinyMT will advance by your character's blink. (`blink(+2)`,`blink(+1)`)
+- When X menu is closed(player is free to move), another movement will advance the TinyMT in time: The character will strech himself/herself inconsistently (Predictable but not recommended).
+- When X menu is being closed, TinyMT will advance by two frames.
+- If you make turns at one position, TinyMT will advance by 1 or 3 frames. Or you trigger the battle....
+
+### How to calibrate the timeline
+Click the `Tiny Timeline Tool`(TTT) on the tool. Change the `Method` to `Friend Safari`. Open X menu to freeze the character strench, pause your game.
+
+![Imgur](http://i.imgur.com/HI9G0TF.png?1)
+
+Put your Tiny seeds in the 4 boxes on the left. (If your tool is still connect to the console, double click the  number label ,`[3]` for example, the tool will fetch those seeds for you)
+
+Click Select/Start button until you see the tiny changes (Oops the character closed her eyes LOL)    
+![Imgur](http://i.imgur.com/v1VP3Hb.png) => ![Imgur](http://i.imgur.com/qW8P1Et.png)
+
+Put your frame number (738398) before change in the first box below, press `Create` on TTT. (You may not need the two lines below in this case, keep them unchanged)
+![Imgur](http://i.imgur.com/ocNW0Ki.png)
+
+Now you will see the TinyMT seeds will advance as TTT predicted.
+
+Sometimes TinyMT will only advance by 1, that happens when character blink twice. Select `blink(+1)` to align the timeline.
+![Imgur](http://i.imgur.com/Um2Pc14.png) => ![Imgur](http://i.imgur.com/uFlo09N.png)  
+![Imgur](http://i.imgur.com/ONcvosV.png)
+
+### How to adjust the TinyMT timeline
+
+The above procedure is telling you how to calibrate the timeline, but sometimes this timeline won't trigger battle.
+![Imgur](http://i.imgur.com/GcrvXwG.png)  
+for example if our target frame is 1000000 but it is not yellow frame.
+Remember what we said, yeah, you can advance TinyMT by closing X menu (press B-X repeatly) several times until you get a good frame. Each time advance by two, you can do the math~.
+
+## IMPORTANT Information
+1) There will be a cooldown period right after battle, which will prevent you triggering next battle. _**Make two steps**_ before doing timeline stuff.
+2) If you are waiting at X menu, be sure to take account of the closing menu(2 frames shift) before hitting target frame. The following configuration is what I did.  
+![Imgur](http://i.imgur.com/PBkrrp3.png?1)  
+![Imgur](http://i.imgur.com/29ZdxbV.png?1)  
+3) To make sure, you'd better add 6 delays to target frame, that's real timing when battle begins.
+4) You may need to calibrate and adjust the Tiny Timeline several times to get a good alignment, so you should practice and do it in advance.
+
+## Hit your frame, catch your perfect Ditto
+Wait until target frame is close, close the X menu and pause the game when target frame is close.
+Click select/start until you reach your frame.
+Double check your frame number, current state and tiny seed again. Hold D-pad in correct direction and press A to make a turn. Here we go.  
+![Imgur](http://i.imgur.com/tbIaXIr.png) => ![Imgur](http://i.imgur.com/AMuFLNs.png)
