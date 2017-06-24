@@ -2,7 +2,7 @@ Pokémon in Friend's Safari will have a chance of having their Hidden Ability if
 
 The shiny rate of Pokemon in the Friend Safari is around ~5/4096 without Shiny Charm (4 additional PID reroll) and ~7/4096 with Shiny Charm. **Bulbapedia wrong again.**
 
-Now RNG in XY Friend Safari is feasible. It's tricky but stable. All the following mechanics and method are discovered by myself(@wwwwwwzx). If you have a better way to adjust the timeline, please let me know. And assumes no responsibility if you don't get your frame. 
+Now RNG in XY Friend Safari is feasible. It's tricky but stable. This is the guide mainly for perfect Ditto. All the following mechanics and method are discovered by myself(@wwwwwwzx). If you have a better way to adjust the timeline, please let me know. And assumes no responsibility if you don't get your frame. 
 
 Here is the first HA shiny 6IVs Ditto in gen6.  
 
@@ -56,18 +56,18 @@ Put your Tiny seeds in the 4 boxes on the left. (If your tool is still connect t
 Click Select/Start button until you see the tiny changes (Oops the character closed her eyes LOL)    
 ![Imgur](http://i.imgur.com/v1VP3Hb.png) => ![Imgur](http://i.imgur.com/qW8P1Et.png)
 
-Put your frame number (738398) before change in the first box below, press `Create` on TTT. (You may not need the two lines below in this case, keep them unchanged)
+Put your frame number (738398) before change in the first box below, press `Create` on TTT. (You may not need the two lines below in this case, keep them unchanged)  
 ![Imgur](http://i.imgur.com/ocNW0Ki.png)
 
 Now you will see the TinyMT seeds will advance as TTT predicted.
 
-Sometimes TinyMT will only advance by 1, that happens when character blink twice. Select `blink(+1)` to align the timeline.
+Sometimes TinyMT will only advance by 1, that happens when character blink twice. Select `blink(+1)` to align the timeline.  
 ![Imgur](http://i.imgur.com/Um2Pc14.png) => ![Imgur](http://i.imgur.com/uFlo09N.png)  
 ![Imgur](http://i.imgur.com/ONcvosV.png)
 
 ### How to adjust the TinyMT timeline
 
-The above procedure is telling you how to calibrate the timeline, but sometimes this timeline won't trigger battle.
+The above procedure is telling you how to calibrate the timeline, but sometimes this timeline won't trigger battle.  
 ![Imgur](http://i.imgur.com/GcrvXwG.png)  
 for example if our target frame is 1000000 but it is not yellow frame.
 Remember what we said, yeah, you can advance TinyMT by closing X menu (press B-X repeatly) several times until you get a good frame. Each time advance by two, you can do the math~.
