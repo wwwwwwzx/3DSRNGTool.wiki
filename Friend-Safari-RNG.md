@@ -2,7 +2,7 @@ Pokémon in Friend's Safari will have a chance of having their Hidden Ability if
 
 The shiny rate of Pokemon in the Friend Safari is around ~5/4096 without Shiny Charm (4 additional PID reroll) and ~7/4096 with Shiny Charm. **Bulbapedia wrong again.**
 
-Now RNG in XY Friend Safari is feasible. It's tricky but stable. This is the guide mainly for perfect Ditto. All the following mechanics and method are discovered by myself(@wwwwwwzx). If you have a better way to adjust the timeline, please let me know. And I assume no responsibility if you don't get your frame. 
+Now RNG in XY Friend Safari is feasible. It's tricky but stable. This is the guide mainly for perfect Ditto. All the following mechanics and method are discovered by myself(@wwwwwwzx), Real96 helped me test this method. If you have a better way to adjust the timeline, please let me know. And I assume no responsibility if you don't get your frame. 
 
 Here is the first HA shiny 6IVs Ditto in gen6.  
 
@@ -41,8 +41,8 @@ For example, if you make a turn at the tiny frame in the following picture. (Hol
 ![Imgur](http://i.imgur.com/e1rnVhj.png)
 
 ### How does TinyMT Change inside Friend Safari?
-- When X menu is opened, the TinyMT will advance by your character's blink. (`blink(+2)`,`blink(+1)`)
-- When X menu is closed(player is free to move), another movement will advance the TinyMT in time: The character will strech himself/herself inconsistently (Predictable but not recommended).
+- When X menu is opened, the TinyMT will advance by your character's blink. (Type `blink(+2)`,`blink(+1)`)
+- When X menu is closed(player is free to move), another movement will advance the TinyMT in time: The character will stretch himself/herself inconsistently (Predictable but not recommended, Type `stretch`).
 - When X menu is being closed, TinyMT will advance by two frames.
 - If you make turns at one position, TinyMT will advance by 1 or 3 frames. Or you trigger the battle....
 
