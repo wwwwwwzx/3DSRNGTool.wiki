@@ -35,7 +35,7 @@ Keep soft-resetting until you get a good seed. (I know it's annoying to SR with 
 ## Calibrate and Adjust the TinyMT timeline using TTT
 
 ### Why we need this?
-Synchro, encounter slots, held item and triggering battle are all determined by TinyMT (one of Pseudorandom Number Generator). The frames we found in the main window are determined by MT. They are both evolving in time. If we want to hit that desired frame, we have to align these two time-based RNG systems.
+Synchro, encounter slots, held item and triggering battle are all determined by TinyMT (one of Pseudorandom Number Generators, which is also used for gen7 eggs). The frames we found in the main window are determined by MT. They are both evolving in time. If we want to hit that desired frame, we have to align these two time-based RNG systems.
 
 For example, if you make a turn at the tiny frame in the following picture. (Hold D-pad in the direction you are not looking at and press A), you will **surely trigger** the encounter of Pokemon in encounter **slot 3** with **synchroed** nature. This tiny frame will exist between main RNG frame 867164 and 867384 shown in the PokeCalcNTR. 
 ![Imgur](http://i.imgur.com/e1rnVhj.png)
