@@ -51,13 +51,14 @@ Click the `Tiny Timeline Tool`(TTT) on the tool. Change the `Method` to `Friend 
 
 ![Imgur](http://i.imgur.com/HI9G0TF.png?1)
 
-Put your Tiny seeds in the 4 boxes on the left. (If your tool is still connect to the console, double click the  number label ,`[3]` for example, the tool will fetch those seeds for you)
+Put your Tiny seeds in the 4 boxes on the left. (If your tool is still connected to the console, double click the  number label ,`[3]` for example, the tool will fetch those seeds for you)  
+
+![Imgur](http://i.imgur.com/ocNW0Ki.png)
 
 Click Select/Start button until you see the tiny changes (Oops the character closed her eyes LOL)    
 ![Imgur](http://i.imgur.com/v1VP3Hb.png) => ![Imgur](http://i.imgur.com/qW8P1Et.png)
 
 Put your frame number (738398) before change in the first box below, press `Create` on TTT. (You may not need the two lines below in this case, keep them unchanged)  
-![Imgur](http://i.imgur.com/ocNW0Ki.png)
 
 Now you will see the TinyMT seeds will advance as TTT predicted.
 
