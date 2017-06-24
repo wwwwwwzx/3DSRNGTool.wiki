@@ -42,8 +42,8 @@ For example, if you make a turn at the tiny frame in the following picture. (Hol
 ![Imgur](http://i.imgur.com/e1rnVhj.png)
 
 ### How does TinyMT Change inside Friend Safari?
-- When X menu is opened, the TinyMT will advance by your character's blink. (Type `blink(+2)`,`blink(+1)`)
-- When X menu is closed(player is free to move), another movement will advance the TinyMT in time: The character will stretch himself/herself inconsistently (Predictable but not recommended, Type `stretch`).
+- When X menu is opened, the TinyMT will advance by your character's blink. (`blink(+2)`,`blink(+1)`)
+- When X menu is closed(player is free to move), another movement will advance the TinyMT in time: The character will stretch himself/herself inconsistently (Predictable but not recommended, `Stretch`).
 - When X menu is being closed, TinyMT will advance by two frames.
 - If you make turns at one position, TinyMT will advance by 1 or 3 frames. Or you trigger the battle....
 
