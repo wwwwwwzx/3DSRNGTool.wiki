@@ -11,9 +11,9 @@ Here is the first HA shiny 6IVs Ditto in gen6.
 ## Requirements
 
 - 3DSRNGTool（v0.9.0 or above, [nightly build](https://ci.appveyor.com/project/wwwwwwzx/3dsrngtool/branch/master/artifacts)）and PokeCalcNTR(G6)
-- A copy of X or Y with Ditto slot unlocked Friend Safari 
-- Pokemon with Synchronize Ability as your party leader
+- A copy of X or Y with Ditto slot unlocked Friend Safari
 - Disable PSS communication
+- Pokemon with Synchronize Ability as your party leader
 - Pokemon that can help you catch the Ditto with _**Imposter**_
 - Patience and luck for initial seed
 
@@ -59,7 +59,7 @@ Put your Tiny seeds in the 4 boxes on the left. (If your tool is still connected
 Click Select/Start button until you see the tiny changes (Oops the character closed her eyes LOL)    
 ![Imgur](http://i.imgur.com/v1VP3Hb.png) => ![Imgur](http://i.imgur.com/qW8P1Et.png)
 
-Put your frame number before change (738398 in my case, also keep the seed before change as starting point) in the first box below, press `Create` on TTT. (You may not need the two rows of controls below in this case, keep them unchanged)  
+Put your frame number before change (738398 in my case) in the first box below, also keep the tiny seeds before change as starting point , press `Create` on TTT. (You may not need the two rows of controls below in this case, keep them unchanged)  
 
 Now you will see the TinyMT seeds will advance as TTT predicted.
 
