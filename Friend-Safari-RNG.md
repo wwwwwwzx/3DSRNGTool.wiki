@@ -80,7 +80,9 @@ You need to recalibrate the timeline afterwards.
 
 If you are waiting at X menu, be sure to take account of the final closing menu advance(2 frames shift) before hitting target frame. The following configuration is what I did.  
 ![Imgur](http://i.imgur.com/PBkrrp3.png?1)  
-![Imgur](http://i.imgur.com/29ZdxbV.png?1) 
+Note here I left 2 frames for closing X menu  
+![Imgur](http://i.imgur.com/29ZdxbV.png?1)  
+Put the frame number you wanna close the X menu, 2 after in manipualte part
 
 ### Another tricky way I used before
 
@@ -88,7 +90,7 @@ Ignore the calibration part, make safe turns at white frames when target frame i
 
 # Important Information
 1) There will be a cooldown period right after battle, which will prevent you triggering next battle. _**Make two steps**_ before doing timeline stuff.
-2) To make sure, you'd better add 6 delays to target frame, that's real timing when battle begins.
+2) To make sure, you'd better add 6 delays to target frame, that's real timing when battle begins. (i.e. put 867322 in `target frame` in TTT)
 3) You may need to calibrate and adjust the Tiny Timeline several times to get a good alignment, so you should practice more and do it in advance.
 4) Synced or not doesn't affect IVs and Ability, but will shift the gender by 1 frame.
 
