@@ -90,7 +90,7 @@ Ignore the calibration part, make safe turns at white frames when target frame i
 
 # Important Information
 1) There will be a cooldown period right after battle, which will prevent you triggering next battle. _**Make two steps**_ before doing timeline stuff.
-2) To make sure, you'd better add 6 delays to target frame, that's real timing when battle begins. (i.e. put 867322 in `target frame` in TTT)
+2) To make sure, you'd better add 6 delays to target frame, that's real timing when battle begins. (i.e. put 867322 in `target frame` in TTT, but hit the target frame 867316)
 3) You may need to calibrate and adjust the Tiny Timeline several times to get a good alignment, so you should practice more and do it in advance.
 4) Synced or not doesn't affect IVs and Ability, but will shift the gender by 1 frame.
 
