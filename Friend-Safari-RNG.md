@@ -44,7 +44,7 @@ For example, if you make a turn at the tiny frame in the following picture. (Hol
 ### How does TinyMT Change inside Friend Safari?
 - When X menu is opened, the TinyMT will advance by your character's blink. (`blink(+2)`,`blink(+1)`)
 - When X menu is closed(player is free to move), another movement will advance the TinyMT in time: The character will stretch himself/herself inconsistently (Predictable but not recommended, `Stretch`).
-- When X menu is being closed, TinyMT will advance by two frames.
+- When X menu is being closed, TinyMT will advance by two frames. (To be confirmed）
 - If you make turns at one position, TinyMT will advance by 1 or 3 frames. Or you trigger the battle....
 
 ### How to calibrate the timeline
@@ -78,11 +78,11 @@ Remember what I said, yeah, you can advance TinyMT by closing X menu (press B-X 
 
 You need to recalibrate the timeline afterwards.
 
-If you are waiting at X menu, be sure to take account of the final closing menu advance(2 frames shift) before hitting target frame. The following configuration is what I did.  
+If you are waiting at X menu, and you observe 2 frames advance (YMMV), then take account of the final closing menu advance(2 frames shift) before hitting target frame. The following configuration is what I did.  
 ![Imgur](http://i.imgur.com/PBkrrp3.png?1)  
 Note here I left 2 frames for closing X menu  
 ![Imgur](http://i.imgur.com/29ZdxbV.png?1)  
-Put the frame number you wanna close the X menu, 2 after in manipualte part
+Put the frame number you wanna close the X menu, `2` after in manipualte part
 
 ### Another tricky way I used before
 
