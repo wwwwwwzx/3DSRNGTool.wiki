@@ -35,10 +35,11 @@ Keep soft-resetting until you get a good seed. (I know it's annoying to SR with 
 
 ## Calibrate and Adjust the TinyMT timeline using TTT
 
-### Why we need this?
-Synchro, encounter slots, held item and triggering battle are all determined by TinyMT (one of Pseudorandom Number Generators, which is also used for gen7 eggs). The IVs spread frames we found in the main window are determined by MT. They are both evolving in time. If we want to hit that desired frame, we have to align these two time-based RNG systems.
+### Why we need this and how to calibrate timeline
+See [Here](https://github.com/wwwwwwzx/3DSRNGTool/wiki/Gen6-TinyMT-Timeline-Calibration)
 
-For example, if you make a turn at the tiny frame in the following picture. (Hold D-pad in the direction you are not looking at and press A), you will **surely trigger** the encounter of Pokemon in encounter **slot 3** with **synchroed** nature. This tiny frame will exist between main RNG frame 867164 and 867384 shown in the PokeCalcNTR. 
+### How to read the results
+For example, if you make a turn at the tiny frame in the following picture. (Hold D-pad in the direction you are not looking at and press A), you will **surely trigger** the encounter of Pokemon in encounter **slot 3** with **synchroed** nature. This tiny frame will exist between main RNG frame 867164 and 867384 shown in the PokeCalcNTR.  
 ![Imgur](http://i.imgur.com/e1rnVhj.png)
 
 ### How does TinyMT Change inside Friend Safari?
@@ -46,26 +47,6 @@ For example, if you make a turn at the tiny frame in the following picture. (Hol
 - When X menu is closed(player is free to move), another movement will advance the TinyMT in time: The character will stretch himself/herself inconsistently (Predictable but not recommended, `Stretch`).
 - When X menu is being closed, TinyMT will advance by two frames. (To be confirmed）
 - If you make turns at one position, TinyMT will advance by 1 or 3 frames. Or you trigger the battle....
-
-### How to calibrate the timeline
-Click the `Tiny Timeline Tool`(TTT) on the tool. Change the `Method` to `Friend Safari`. Open X menu to freeze the character stretch moves, pause your game.
-
-![Imgur](http://i.imgur.com/HI9G0TF.png?1)
-
-Put your Tiny seeds in the 4 boxes on the left. (If your tool is still connected to the console, double click the  number label ,`[3]` for example, the tool will fetch those seeds for you)  
-
-![Imgur](http://i.imgur.com/ocNW0Ki.png)
-
-Click Select/Start button until you see the tiny changes (Oops the character closed her eyes LOL)    
-![Imgur](http://i.imgur.com/v1VP3Hb.png) => ![Imgur](http://i.imgur.com/qW8P1Et.png)
-
-Put your frame number before change (738398 in my case) in the first box below, also keep the tiny seeds before change as starting point , press `Create` on TTT. (You may not need the two rows of controls below in this case, keep them unchanged)  
-
-Now you will see the TinyMT seeds will advance as TTT predicted.
-
-Sometimes TinyMT will only advance by 1, that happens when character blink twice. Select `blink(+1)` to align the timeline.  
-![Imgur](http://i.imgur.com/Um2Pc14.png) => ![Imgur](http://i.imgur.com/uFlo09N.png)  
-![Imgur](http://i.imgur.com/ONcvosV.png)
 
 ### How to adjust the TinyMT timeline
 
