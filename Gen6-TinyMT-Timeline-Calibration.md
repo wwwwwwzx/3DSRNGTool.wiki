@@ -1,7 +1,7 @@
 # Why and when do we need this?
 Synchro, encounter slots, held item, hidden ability of horde and triggering battle are all determined by TinyMT (one of Pseudorandom Number Generators, which is also used for gen7 eggs). The IVs spread frames we found in the main window are determined by MT(Mersenne Twister, the Main RNG of gen6). They are both evolving in time. If we want to hit that desired frame, we have to align these two time-based RNG systems.
 
-Note that these two system evolve independently so (1)synchro will NOT affect the IVs spread of main RNG frames (2) We can hit every Main RNG frames by adjusting the TinyMT.
+Note that these two system evolve independently so (1)Synchro will NOT affect the IVs spread of main RNG frames (2) We can hit every main RNG frames by adjusting the TinyMT.
 
 # How does TinyMT Change?
 - When player movement is freezed, the TinyMT will advance by your character's blink. (`blink(+2)`,`blink(+1)`)
