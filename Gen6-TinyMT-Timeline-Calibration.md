@@ -1,11 +1,12 @@
-# Why we need this?
+# Why and when do we need this?
 Synchro, encounter slots, held item and triggering battle are all determined by TinyMT (one of Pseudorandom Number Generators, which is also used for gen7 eggs). The IVs spread frames we found in the main window are determined by MT. They are both evolving in time. If we want to hit that desired frame, we have to align these two time-based RNG systems.
 
 # How does TinyMT Change?
 - When player movement is freezed, the TinyMT will advance by your character's blink. (`blink(+2)`,`blink(+1)`)
 - When player is free to move, another movement will advance the TinyMT in time: The character will stretch himself/herself inconsistently (Predictable but not recommended, `Stretch`).
 - When player is soaring in the sky, the tiny frame is advancing constantly(`Soaring`)
-- If you make turns at one position, TinyMT will advance by 1 or 3 frames. Or you trigger the battle....
+- If you make turns at one position, TinyMT will advance by 1 or 3 frames(in grass).
+- Scene changes, Tiny will advance a lot.
 
 # How to calibrate the timeline
 Click the `Tiny Timeline Tool`(TTT) on the tool. Open X menu or talk to the portal ring/clouds to freeze the character stretch moves, pause your game.
@@ -26,3 +27,7 @@ Now you will see the TinyMT seeds will advance as TTT predicted.
 Sometimes TinyMT will only advance by 1, that happens when character blink twice. Select `blink(+1)` to align the timeline.  
 ![Imgur](http://i.imgur.com/Um2Pc14.png) => ![Imgur](http://i.imgur.com/uFlo09N.png)  
 ![Imgur](http://i.imgur.com/ONcvosV.png)
+
+Other kind of advancement is similar.
+
+If you have multiple factors, calibrate them as what you see.
