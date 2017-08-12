@@ -10,16 +10,16 @@ After landing the desired timeline, just follow the normal RNG procedures as you
 - Method : Friend Safari
 - Put number of total encounter slots in the box near `Method`
 - Calibration : 1 x Blink(+1/+2)
-- Adjustment: 0-2 when you quit the menu. (Research needed)
+- Adjustment: Rarely +2 advance
 - Delay : 6
 ### Portal Legends
 - Method : Cutscenes Sync
-- Put number of your party Pokemon in the box near `Method`, better without active Pokerus
+- Put number of your party Pokemon in the box near `Method`
 - Calibration : 1 x Blink(+1/+2)
 - Delay : 16
 ### Soaring Legends
 - Method : Cutscenes Sync
-- Put number of your party Pokemon in the box near `Method`, better without active Pokerus
+- Put number of your party Pokemon in the box near `Method`
 - Calibration : 1 x Soaring
 - Delay : __14__ not 88!!
 ### Southern Island Latios/Latias
@@ -32,9 +32,13 @@ After landing the desired timeline, just follow the normal RNG procedures as you
 - Delay : 0
 ### Deoxys
 - Method : Cutscenes Sync
-- Calibration : 1 x Blink(+1/+2) 1 x Cry (at target frame `x`)
+- Calibration : 1 x Blink(+1/+2), 1 x Cry (at target frame `x`)
 - Delay : 300
 ### Regirock/Registeel/Regirock
 - Method : Cutscenes Sync
-- Calibration : 1 x Blink(+1/+2) 1 x Cry (at frame `x + 8`)
+- Calibration : 1 x Blink(+1/+2), 1 x Cry (at frame `x + 8`)
 - Delay : Unstable
+### Kecleon
+- Method : Instant Sync
+- Calibration : Lavaridge: 1 x Blink(+1/+2) / Mossdeep: Affected by NPC movement
+- Delay : 0
