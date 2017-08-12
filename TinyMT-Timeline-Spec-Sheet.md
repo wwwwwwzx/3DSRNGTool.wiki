@@ -40,5 +40,5 @@ After landing the desired timeline, just follow the normal RNG procedures as you
 - Delay : Unstable
 ### Kecleon
 - Method : Instant Sync
-- Calibration : Lavaridge: 1 x Blink(+1/+2) / Mossdeep: Affected by NPC movement
+- Calibration : 1 x Blink(+1/+2)
 - Delay : 0
