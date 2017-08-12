@@ -8,18 +8,18 @@ After landing the desired timeline, just follow the normal RNG procedures as you
 ## Data Sheet
 ### Friend Safari
 - Method : Friend Safari
-- Put number of total encounter slots in the box after `Method`
+- Put number of total encounter slots in the box near `Method`
 - Calibration : 1 x Blink(+1/+2)
 - Adjustment: 0-2 when you quit the menu. (Research needed)
 - Delay : 6
 ### Portal Legends
 - Method : Portal/Soaring
-- Put number of your party Pokemon in the box after `Method`, better without active Pokerus
+- Put number of your party Pokemon in the box near `Method`, better without active Pokerus
 - Calibration : 1 x Blink(+1/+2)
 - Delay : 16
 ### Soaring Legends
 - Method : Portal/Soaring
-- Put number of your party Pokemon in the box after `Method`, better without active Pokerus
+- Put number of your party Pokemon in the box near `Method`, better without active Pokerus
 - Calibration : 1 x Soaring
 - Delay : __14__ not 88!!
 ### Southern Island Latios/Latias
