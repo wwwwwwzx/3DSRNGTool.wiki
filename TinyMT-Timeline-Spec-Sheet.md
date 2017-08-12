@@ -26,6 +26,10 @@ After landing the desired timeline, just follow the normal RNG procedures as you
 - Method : InstantSync
 - Calibration : 2 x Blink(+1/+2)
 - Delay : 0
+### Rayquaza
+- Method : InstantSync
+- Calibration : 3 x Blink(+1/+2)
+- Delay : 0
 ### Deoxys
 - Method : Portal/Soaring
 - Calibration : 1 x Blink(+1/+2)
