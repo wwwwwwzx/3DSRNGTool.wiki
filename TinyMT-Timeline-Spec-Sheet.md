@@ -14,5 +14,5 @@
 ### Friend Safari
 - Calibration : 1 x Blink(+1/+2)
 - Method: Friend Safari
-- Put unlocked slots in the box after `Method`
+- Put number of total encounter slots in the box after `Method`
 - _Consider 6F Main RNG delay_
