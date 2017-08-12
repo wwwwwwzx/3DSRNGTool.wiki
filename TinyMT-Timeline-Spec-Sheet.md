@@ -24,7 +24,7 @@ After landing the desired timeline, just follow the normal RNG procedures as you
 - Method : Portal/Soaring
 - Put number of your party Pokemon in the box after `Method`, better without active Pokerus
 - Calibration : 1 x Soaring
-- Delay : __14__
+- Delay : __14__ not 88!!
 ### Friend Safari
 - Method : Friend Safari
 - Put number of total encounter slots in the box after `Method`
