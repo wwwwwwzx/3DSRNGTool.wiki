@@ -4,7 +4,7 @@
 ### Deoxys
 - Method: Portal/Soaring
 - Calibration : 1 x Blink(+1/+2)
-- Adjustment: 1 at your target frame, i.e. when you are going to press A. (for cry, Tiny advance 1)
+- Adjustment: 1 at your target frame, i.e. when you are going to press A. (For cry, Tiny advance 1)
 - _Consider 300F Main RNG delay_
 ### Portal Legends
 - Method: Portal/Soaring
