@@ -13,6 +13,6 @@
 - _Consider 14F Main RNG delay_
 ### Friend Safari
 - Calibration : 1 x Blink(+1/+2)
-- Method: Friend Safari after `method`
-- Put unlocked slots in the box after 
+- Method: Friend Safari
+- Put unlocked slots in the box after `Method`
 - _Consider 6F Main RNG delay_
