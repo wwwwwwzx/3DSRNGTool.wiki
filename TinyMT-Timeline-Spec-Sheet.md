@@ -38,4 +38,3 @@ After landing the desired timeline, just follow the normal RNG procedures as you
 - Method : Cutscenes Sync
 - Calibration : 1 x Blink(+1/+2) 1 x Cry (at frame `x + 8`)
 - Delay : Unstable
--
