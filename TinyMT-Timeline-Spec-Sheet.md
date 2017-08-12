@@ -13,25 +13,29 @@ After landing the desired timeline, just follow the normal RNG procedures as you
 - Adjustment: 0-2 when you quit the menu. (Research needed)
 - Delay : 6
 ### Portal Legends
-- Method : Portal/Soaring
+- Method : Cutscenes Sync
 - Put number of your party Pokemon in the box near `Method`, better without active Pokerus
 - Calibration : 1 x Blink(+1/+2)
 - Delay : 16
 ### Soaring Legends
-- Method : Portal/Soaring
+- Method : Cutscenes Sync
 - Put number of your party Pokemon in the box near `Method`, better without active Pokerus
 - Calibration : 1 x Soaring
 - Delay : __14__ not 88!!
 ### Southern Island Latios/Latias
-- Method : InstantSync
+- Method : Instant Sync
 - Calibration : 2 x Blink(+1/+2)
 - Delay : 0
 ### Rayquaza
-- Method : InstantSync
+- Method : Instant Sync
 - Calibration : 3 x Blink(+1/+2)
 - Delay : 0
 ### Deoxys
-- Method : Portal/Soaring
-- Calibration : 1 x Blink(+1/+2)
-- Adjustment: 1 at your target frame `x`, i.e. when you are going to press A. (This is for its cry, Tiny advance 1)
+- Method : Cutscenes Sync
+- Calibration : 1 x Blink(+1/+2) 1 x Cry (at target frame `x`)
 - Delay : 300
+### Regirock/Registeel/Regirock
+- Method : Cutscenes Sync
+- Calibration : 1 x Blink(+1/+2) 1 x Cry (at frame `x + 8`)
+- Delay : Unstable
+-
