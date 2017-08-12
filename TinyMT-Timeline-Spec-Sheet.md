@@ -13,7 +13,7 @@ After landing the desired timeline, just follow the normal RNG procedures as you
 ### Deoxys
 - Method : Portal/Soaring
 - Calibration : 1 x Blink(+1/+2)
-- Adjustment: 1 at your target frame `x`, i.e. when you are going to press A. (For cry, Tiny advance 1)
+- Adjustment: 1 at your target frame `x`, i.e. when you are going to press A. (This is for its cry, Tiny advance 1)
 - Delay : 300
 ### Portal Legends
 - Method : Portal/Soaring
