@@ -34,7 +34,7 @@ After landing the desired timeline, just follow the normal RNG procedures as you
 - Method : Cutscenes Sync
 - Calibration : 1 x Blink(+1/+2), 1 x Cry (at target frame `x`)
 - Delay : 300
-### Regirock/Registeel/Regirock
+### Regi-Trio
 - Method : Cutscenes Sync
 - Calibration : 1 x Blink(+1/+2), 1 x Cry (at frame `x + 8`), <1 x stretch>
 - Delay : Unstable
@@ -43,6 +43,10 @@ After landing the desired timeline, just follow the normal RNG procedures as you
 - Calibration : 1 x Blink(+1/+2)
 - Delay : 0
 ### Voltorb/Electrode
-- Method : Instant Sync
-- Calibration : 1 x Blink(+1/+2), <1 x stretch>
+- Method : __Instant Sync__
+- Calibration : 1 x Blink(+1/+2)
 - Delay : Unstable
+### Kanto Legend Birds
+- Method : Cutscenes Sync
+- Calibration : 1 x Blink(+1/+2)
+- Delay : 114
