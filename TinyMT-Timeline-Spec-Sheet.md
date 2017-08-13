@@ -9,7 +9,7 @@ After landing the desired timeline, just follow the normal RNG procedures as you
 ### Friend Safari
 - Method : Friend Safari
 - Put number of total encounter slots in the box near `Method`
-- Calibration : 1 x Blink(+1/+2)
+- Calibration : 1 x Blink(+1/+2) <1 x stretch>
 - Adjustment: Rarely +2 advance
 - Delay : 6
 ### Portal Legends
@@ -36,9 +36,13 @@ After landing the desired timeline, just follow the normal RNG procedures as you
 - Delay : 300
 ### Regirock/Registeel/Regirock
 - Method : Cutscenes Sync
-- Calibration : 1 x Blink(+1/+2), 1 x Cry (at frame `x + 8`)
+- Calibration : 1 x Blink(+1/+2), 1 x Cry (at frame `x + 8`), <1 x stretch>
 - Delay : Unstable
 ### Kecleon
 - Method : Instant Sync
 - Calibration : 1 x Blink(+1/+2)
 - Delay : 0
+### Voltorb/Electrode
+- Method : Instant Sync
+- Calibration : 1 x Blink(+1/+2), <1 x stretch>
+- Delay : Unstable
