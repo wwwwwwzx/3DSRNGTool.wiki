@@ -44,7 +44,7 @@ After landing the desired timeline, just follow the normal RNG procedures as you
 - Delay : 0
 ### Voltorb/Electrode
 - Method : __Instant Sync__
-- Calibration : 1 x Blink(+1/+2)
+- Calibration : 1 x Blink(+1/+2), <1 x stretch>
 - Delay : Unstable
 ### Zygarde
 - Method : __Cutscenes Sync__
