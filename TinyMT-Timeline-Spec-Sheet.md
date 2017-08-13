@@ -46,6 +46,10 @@ After landing the desired timeline, just follow the normal RNG procedures as you
 - Method : __Instant Sync__
 - Calibration : 1 x Blink(+1/+2)
 - Delay : Unstable
+### Mewtwo
+- Method : Cutscenes Sync
+- Calibration : TinyMT stops advancing at final screen
+- Delay : 2
 ### Kanto Legend Birds
 - Method : Cutscenes Sync
 - Calibration : 1 x Blink(+1/+2)
