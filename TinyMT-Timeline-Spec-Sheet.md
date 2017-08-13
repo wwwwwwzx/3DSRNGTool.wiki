@@ -16,7 +16,7 @@ After landing the desired timeline, just follow the normal RNG procedures as you
 - Method : Cutscenes Sync
 - Put number of your party Pokemon in the box near `Method`
 - Calibration : 1 x Blink(+1/+2)
-- Delay : 16
+- Delay : 16/20. Same as the `Delay` on the tool.
 ### Soaring Legends
 - Method : Cutscenes Sync
 - Put number of your party Pokemon in the box near `Method`
@@ -37,7 +37,7 @@ After landing the desired timeline, just follow the normal RNG procedures as you
 ### Regi-Trio
 - Method : Cutscenes Sync
 - Calibration : 1 x Blink(+1/+2), 1 x Cry (at frame `x + 8`), <1 x stretch>
-- Delay : Unstable
+- Delay : Same as the `Delay` on the tool.
 ### Kecleon/Spiritomb
 - Method : Instant Sync
 - Calibration : 1 x Blink(+1/+2)
@@ -45,7 +45,11 @@ After landing the desired timeline, just follow the normal RNG procedures as you
 ### Voltorb/Electrode
 - Method : __Instant Sync__
 - Calibration : 1 x Blink(+1/+2), <1 x stretch>
-- Delay : Unstable
+- Delay : Same as the `Delay` on the tool.
+### Xerneas/Yveltal
+- Method : Cutscenes Sync
+- Calibration : 1 x Blink(+1/+2), 1 x Cry (at target frame `x`)
+- Delay : Same as the `Delay` on the tool.
 ### Zygarde
 - Method : __Cutscenes Sync__
 - Calibration : 1 x Blink(+1/+2)
