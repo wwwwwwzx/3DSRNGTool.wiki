@@ -38,7 +38,7 @@ After landing the desired timeline, just follow the normal RNG procedures as you
 - Method : Cutscenes Sync
 - Calibration : 1 x Blink(+1/+2), 1 x Cry (at frame `x + 8`), <1 x stretch>
 - Delay : Unstable
-### Kecleon
+### Kecleon/Spiritomb
 - Method : Instant Sync
 - Calibration : 1 x Blink(+1/+2)
 - Delay : 0
@@ -46,9 +46,13 @@ After landing the desired timeline, just follow the normal RNG procedures as you
 - Method : __Instant Sync__
 - Calibration : 1 x Blink(+1/+2)
 - Delay : Unstable
+### Zygarde
+- Method : __Cutscenes Sync__
+- Calibration : 1 x Blink(+1/+2)
+- Delay : 0
 ### Mewtwo
 - Method : Cutscenes Sync
-- Calibration : TinyMT stops advancing at final screen
+- _TinyMT stops advancing at final screen_
 - Delay : 2
 ### Kanto Legend Birds
 - Method : Cutscenes Sync
