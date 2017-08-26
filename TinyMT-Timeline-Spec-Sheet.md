@@ -32,12 +32,14 @@ After landing the desired timeline, just follow the normal RNG procedures as you
 - Delay : 0
 ### Deoxys
 - Method : Cutscenes Sync
-- Calibration : 1 x Blink(+1/+2), 1 x Cry (at target frame `x`)
+- Calibration : 1 x Blink(+1/+2)
 - Delay : 300
+- Cry at target frame `x`
 ### Regi-Trio
 - Method : Cutscenes Sync
-- Calibration : 1 x Blink(+1/+2), 1 x Cry (at frame `x + 8`), <1 x stretch>
+- Calibration : 1 x Blink(+1/+2), <1 x stretch>
 - Delay : Same as the `Delay` on the tool.
+- Cry at target frame `x+8`
 ### Kecleon/Spiritomb
 - Method : Instant Sync
 - Calibration : 1 x Blink(+1/+2)
@@ -48,8 +50,9 @@ After landing the desired timeline, just follow the normal RNG procedures as you
 - Delay : Same as the `Delay` on the tool.
 ### Xerneas/Yveltal
 - Method : Cutscenes Sync
-- Calibration : 1 x Blink(+1/+2), 1 x Cry (at target frame `x`)
+- Calibration : 1 x Blink(+1/+2)
 - Delay : Same as the `Delay` on the tool.
+- Cry at target frame `x`
 ### Zygarde
 - Method : __Cutscenes Sync__
 - Calibration : 1 x Blink(+1/+2)
