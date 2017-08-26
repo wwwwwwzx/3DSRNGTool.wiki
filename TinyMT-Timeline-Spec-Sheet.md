@@ -1,10 +1,3 @@
-## How to "consider" the delay
-Why? When you press A at frame number `x`, the Pokemon actually will be generated at frame `y = x + delay`. TinyMT might continue to advance during the delay.
-
-Assume you find your target frame number `x` from the __main RNG window__, then put `y = x + delay`  in `target frame` of __TTT__. And keep `y` in your mind _when and only when_ you look at the `Main RNG Frame` column for TinyMT RNG results.
-
-After landing the desired timeline, just follow the normal RNG procedures as you did before, i.e. You should not put `y` into `target frame` of __main RNG window__, nor press A at frame `y`.
-
 ## Data Sheet
 ### Friend Safari
 - Method : Friend Safari
@@ -34,12 +27,12 @@ After landing the desired timeline, just follow the normal RNG procedures as you
 - Method : Cutscenes Sync
 - Calibration : 1 x Blink(+1/+2)
 - Delay : 300
-- Cry at target frame `x`
+- Cry at target frame +0F
 ### Regi-Trio
 - Method : Cutscenes Sync
 - Calibration : 1 x Blink(+1/+2), <1 x stretch>
 - Delay : Same as the `Delay` on the tool.
-- Cry at target frame `x+8`
+- Cry at target frame +8F
 ### Kecleon/Spiritomb
 - Method : Instant Sync
 - Calibration : 1 x Blink(+1/+2)
@@ -52,7 +45,7 @@ After landing the desired timeline, just follow the normal RNG procedures as you
 - Method : Cutscenes Sync
 - Calibration : 1 x Blink(+1/+2)
 - Delay : Same as the `Delay` on the tool.
-- Cry at target frame `x`
+- Cry at target frame +0F
 ### Zygarde
 - Method : __Cutscenes Sync__
 - Calibration : 1 x Blink(+1/+2)
