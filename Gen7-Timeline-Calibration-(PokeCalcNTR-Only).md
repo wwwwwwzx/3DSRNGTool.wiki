@@ -45,7 +45,7 @@ There will be two types of character movements animations per gender.
 
 ## How to calibrate a timeline 2.0?
 1. Follow the normal timeline calibration procedure. When verify the timeline, DO NOT advance too much. (Note: For the this step, the number next to `Fidget` should be below `Starting Frame`)
-2. Keep an eye on your character, when his/her movements is about to start, pause the game. (Note: make sure you pause at **the first movement** after the starting frame)
+2. Keep an eye on your character, when his/her movements is about to end, pause the game. (Note: make sure you pause at **the first movement** after the starting frame)
 3. Advance carefully until you see the timeline is off. For example, the timeline shows(1000 -> 1009), however you see the game advance to 1011 from 1000.
 4. Put the last correct frame to `Fidget`, i.e `1000` and choose `Boy`/`Girl`
 5. Hit `Calculate` and see the magic. You'll notice all these fidgets always happens on a `★` frame and right after the movement animation.
