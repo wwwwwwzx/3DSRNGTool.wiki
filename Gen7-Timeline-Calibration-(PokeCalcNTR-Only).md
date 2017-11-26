@@ -22,7 +22,7 @@ Under Mark column, -: safe frames, ?: unsafe frames, ★: blink will happen soon
 ## How to calibrate a timeline?
 1. Pause the game at the last input. (Note: Suppress RNG noise before calibration)
 2. Select Frame Range mode in RNG Info box -> Reset Filters (Note: Don't worry about any nice ivs spreads for now) -> check Safe F Only -> click Calculate.
-3. Advance to the nearest safe frame you can reach, right click and Set as Current Frame. (Note: You might not able to land on the exact safe frame you looked at. As long as it's safe frame, that's fine)
+3. Advance to the nearest safe frame you can reach, right click and Set as Starting Frame. (Note: You might not able to land on the exact safe frame you looked at. As long as it's safe frame, that's fine)
 4. Now switch mode to Create Timeline/s and hit Calculate.
 5. Advance a number of times(clicking select), or let the game run for a while (click start to unpause and pause again), verify the timeline matches. (Note: Sometimes you will find an error here, like wrong initial seed)
 6. After checking the timeline, the calibration is done~
