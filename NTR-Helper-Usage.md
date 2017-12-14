@@ -1,4 +1,4 @@
-For X, Y(1.5), Omega Ruby, Alpha Sapphire(1.4), Sun, Moon(1.2), Ultra Sun, Ultra Moon:
+For X, Y(1.5), Omega Ruby, Alpha Sapphire(1.4), Sun, Moon(1.2), Ultra Sun, Ultra Moon(1.1):
 
 ## Usage:
 - Look for your 3DS' IP using FBI/Homebrew/Luma, input your console IP address. Make sure your PC running this tool and your console are in the same network.
@@ -14,17 +14,17 @@ For X, Y(1.5), Omega Ruby, Alpha Sapphire(1.4), Sun, Moon(1.2), Ultra Sun, Ultra
 - (Ultra) Moon will be recognized as (Ultra) Sun due to the same process name, it's normal.
 
 ## ID Bot Usage
-- Enable Input Redirection feature via Rosalina menu (L+Down+Select => Miscellaneous options... => Start InputRedirecion) you will see the Console's IP upper-right.
+- Enable Input Redirection feature via Rosalina menu. (L+Down+Select => Miscellaneous options... => Start InputRedirecion) You will see the Console's IP upper-right.
 - Open this RNG Tool, click `Tool`-`NTR Helper`
 - Put your starting frame and target frame in `ID bot` box. Put IP in the text box there.
-- If you are going to play the game in **Japanese**. Check the `JPN` option to tell ID bot the correct keyboard position of `Enter` on the touch screen.
+- If you are going to play the game in **Japanese**. Check the `JPN` option to tell ID bot the corresponding keyboard position of `Enter` on the touch screen.
 - Set proper `Bot speed` according to your internet condition.
 - If you use Rosalina menu, DO NOT press `connect`, press `A` button in the ID bot to check the connection.
 - Use `MashA` or press A manually to get to the starting screen as following, which will also be the screen when the bot stops.
 - Click `Start` button to start botting
-- The bot will stop at CORRECT position for your target TID. (It's normal for ORAS that the bot stops 1 frame before target)
+- The bot will stop at RIGHT position for your target TID. (In ORAS, the bot stops 1 frame before target as intended)
 
-### Starting Screen  
+### Screen to start with
 ORAS upper screen:  
 ![](https://i.imgur.com/kD9BbAi.png)  
 SuMo/USUM lower screen:  
