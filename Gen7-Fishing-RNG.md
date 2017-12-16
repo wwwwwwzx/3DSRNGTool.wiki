@@ -39,5 +39,5 @@
 
 ## Notes
 - If you are on a Lapras, the `Consider Delay` in `RNG Info` should be `0`, otherwise it's `-2`
-- Sometimes if you fish at one spot for the first time, the `Delay` under `Bubbling` should be larger than `78`, press up arrow to adjust that. (`89` for USUM, `97` for SM)
+- Sometimes if you fish at one spot for the first time, the `Delay` under `Bubbling` should be larger than `78`, press up arrow button of the numerical control to adjust that. (`89` for USUM, `97` for SM)
 - Some spots might have changing NPC count. For example, at Seafork Village Pelipper will occasionally pass by.
