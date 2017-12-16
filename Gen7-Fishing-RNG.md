@@ -5,8 +5,8 @@
 - `Wild RNG` Tab => Category: `Fishing` => Location: `Seafork Village` => Check `Bubbling`
 - [Calibrate timeline](https://github.com/wwwwwwzx/3DSRNGTool/wiki/Gen7-Timeline-Calibration-(PokeCalcNTR-Only))
 - Check `UB\QR Only` => Slot `4` => Uncheck 'Overview'
-- Use fishing rod at `Fishing` (e.g. 4926)
-- Pull out the fishing rod at `Frame` (e.g. 5116)
+- Use fishing rod at the frame under `Fishing` (e.g. 4926)
+- Pull out the fishing rod at the frame under `Frame` (e.g. 5116)
 ![](https://i.imgur.com/sya6oS6.png)
 
 ## For shiny Pokemon
@@ -16,7 +16,7 @@
 - Check `Shiny Only` => Choose the Pokemon you want => Uncheck 'Overview'
 - Choose one cyan frame without ? mark
 - Use fishing rod at the frame under `Fishing` column (e.g. 10263)
-- Pull out the fishing rod under `Frame` column (e.g. 10570)
+- Pull out the fishing rod at the frame under `Frame` column (e.g. 10570)
 ![](https://i.imgur.com/xUBSXZZ.png)
 
 ## How does it work (Algorithm)
