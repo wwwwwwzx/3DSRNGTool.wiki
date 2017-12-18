@@ -11,7 +11,6 @@ For X, Y(1.5), Omega Ruby, Alpha Sapphire(1.4), Sun, Moon(1.2), Ultra Sun, Ultra
 - The initial seed of Gen6 game is generated once you enter the continue screen.
 - If you want to reset the initial seed (Gen 6 only), please keep the connection, press B at continue screen, and go through title screen again. This tool will get the initial seed seamlessly. So `NTR Helper` won't disconnect the Gen6 games automatically now. 
 - You can establish the connection via `Connect` button, then you can double click one of the labels of TinyMT status textboxes (in TTT or Egg RNG tab) to keep track of them.
-- (Ultra) Moon will be recognized as (Ultra) Sun due to the same process name, it's normal.
 
 ## ID Bot Usage
 - Enable Input Redirection feature via Rosalina menu. (L+Down+Select => Miscellaneous options... => Start InputRedirecion) You will see the Console's IP upper-right.
