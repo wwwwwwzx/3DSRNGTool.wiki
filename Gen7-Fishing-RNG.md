@@ -31,14 +31,15 @@
 
 ## How does it work (Algorithm)
 1. As always using SFMT, should consider the player's and NPCs' blink.
-2. When you press `A` at a fishing spot, you cast the fishing rod. 2 frames are used for delay calculation.
-3. Animation Time = `(random(60) + 78/89/97) * 1/30` seconds
-4. Determine whether something will bite or not: if `random(100) < bite chance(%)`, the exclamation mark pops up.
-5. In the following `(32 ~ 40) * 1/30` seconds you can pull the fish off water. If you don't do so within that time, then the fishing is cancelled.
-6. You press A on the exclamation mark: if `random(100) < encounter rate(%)`, it's a Pokemon, otherwise you will get a random item.
-7. 1. If it's a pokemon, after `0.433/0.467` seconds, the pokemon will be generated
+2. When you press `A` at a fishing spot, you cast the fishing rod. 1 frame is used for delay calculation.
+3. 0~2 frames used for unknown reason
+4. Animation Time = `(random(60) + 78/89/97) * 1/30` seconds
+5. Determine whether something will bite or not: if `random(100) < bite chance(%)`, the exclamation mark pops up.
+6. In the following `(32 ~ 40) * 1/30` seconds you can pull the fish off water. If you don't do so within that time, then the fishing is cancelled.
+7. You press A on the exclamation mark: if `random(100) < encounter rate(%)`, it's a Pokemon, otherwise you will get a random item.
+8. 1. If it's a Pokemon, after `0.433/0.467` seconds, the Pokemon will be generated
    2. If it's a item, after `1.533` seconds, the item type will be determined by `rand(100)`
-8. Pokemon generation is the same as normal wilds: Sync => Slot => Level => 61 unknown frames => EC => PID => IVs => Ability => Nature => Gender => Held Item
+9. Pokemon generation is the same as normal wilds: Sync => Slot => Level => 61 unknown frames => EC => PID => IVs => Ability => Nature => Gender => Held Item
 
 ## Notes
 - If you are on a Lapras, the `Consider Delay` in `RNG Info` should be `0`, otherwise it's `-2`
