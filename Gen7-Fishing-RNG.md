@@ -32,9 +32,9 @@
 ## How does it work (Algorithm)
 1. As always using SFMT, should consider the player's and NPCs' blink.
 2. When you press `A` at a fishing spot, you cast the fishing rod. 1 frame is used for delay calculation.
-3. 0~2 frames used for unknown reason
+3. 1 frames used for unknown reason
 4. Animation Time = `(random(60) + 78/89/97) * 1/30` seconds
-5. Determine whether something will bite or not: if `random(100) < bite chance(%)`, the exclamation mark pops up.
+5. Determine whether something will bite or not: if `random(100) < bite chance(%)`, the exclamation mark pops up. If a Pokemon with suction cups ability is in your first party slot, skip this part and guarantee a bite.
 6. In the following `(32 ~ 40) * 1/30` seconds you can pull the fish off water. If you don't do so within that time, then the fishing is cancelled.
 7. You press A on the exclamation mark: if `random(100) < encounter rate(%)`, it's a Pokemon, otherwise you will get a random item.
 8. 1. If it's a Pokemon, after `0.433/0.467` seconds, the Pokemon will be generated
