@@ -22,12 +22,9 @@
 ![](https://i.imgur.com/xUBSXZZ.png)
 
 ## Item slots
-- You should look at the number under `Slot`
 ### At Seafork Village
-- Slot 1 <00-59>: Pearl/ Big Pearl
-- Slot 2 <60-89>: Sticky Barb
-- Slot 3 <90-98>: Bottle Cap
-- Slot 4 <99>: Gold Bottle Cap (bubbling only)
+- Bubbling: <00-79> Big Pearl <80-98> Bottle Cap <99> Gold Bottle Cap.
+- Normal: <00-59> Pearl <60-89>: Sticky Barb  <90-99>: Bottle Cap
 
 ## How does it work (Algorithm)
 1. As always using SFMT, should consider the player's and NPCs' blink.
