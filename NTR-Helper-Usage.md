@@ -3,7 +3,7 @@ For X, Y(1.5), Omega Ruby, Alpha Sapphire(1.4), Sun, Moon(1.2), Ultra Sun, Ultra
 ## Usage:
 - Look for your 3DS' IP using FBI/Homebrew/Luma, input your console IP address. Make sure your PC running this tool and your console are in the same network.
 - Install and start NTR-CFW (3.4 or above) before you start the game.
-- **Gen7**: Stop at title screen or continue screen. Or at anytime if you have applied the NFC patch.
+- **Gen7**: Stop at title screen or continue screen（BootNTR-Mode3 needs to enable debugger manually). Or at anytime if you have applied the NFC patch.
 - **Gen6**: Hold the left arrow key of your console while the game is starting, until the screen flashes 3 times. The game will freeze here until you do the next step, don't worry.
 - Hit `One Click` button, the tool will try to connect the console and help you grab the initial seed and TSV.
 
