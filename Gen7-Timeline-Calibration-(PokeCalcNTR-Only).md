@@ -8,7 +8,6 @@ Usually it works when other RNG sources are suppressed, such as most of final sc
 NPC = 0 is simple and trivial. Timeline is not required. It doesn't make any differences except for several moments in a long life frame.
 
 ## What's a safe frame
-
 When you try to hit a frame (press ``A`` at a certain frame number), the IVs spread is determined by not only the frame you choose but also the history of npcs blink status due to the frame advancement between A pressing and the real moment when the Pokemon is generated.
 
 A safe frame is confirmed to be away from blink cooldown and without unpredictable history. Because the player character as well as npcs open their eyes wildly, if you hit this frame the future is only determined without knowing the history.
@@ -20,10 +19,10 @@ Other unsafe frames will be safe if you know the history of NPCs' blinks, that's
 Under Mark column, -: safe frames, ?: unsafe frames, ★: blink will happen soon.
 
 ## How to calibrate a timeline?
-1. Pause the game at the last input. (Note: Suppress RNG noise before calibration)
-2. Select Frame Range mode in RNG Info box -> Reset Filters (Note: Don't worry about any nice ivs spreads for now) -> check Safe F Only -> click Calculate.
-3. Advance to the nearest safe frame you can reach, right click and Set as Starting Frame. (Note: You might not able to land on the exact safe frame you looked at. As long as it's safe frame, that's fine)
-4. Now switch mode to Create Timeline/s and hit Calculate.
+1. Pause the game at the [last input](https://github.com/wwwwwwzx/3DSRNGTool/blob/master/README.md#final-screen) to suppress RNG noise before calibration. (Note: NPC movements and dialogue keypress could mess up the calibrated timeline.)
+2. Select `Frame Range` mode in `RNG Info` box -> Reset Filters (Note: Don't worry about any nice ivs spreads for now) -> check `Safe F Only` -> click `Calculate`.
+3. Advance to the nearest safe frame you can reach, right click and `Set as Starting Frame`. (Note: You might not able to land on the exact safe frame you looked at. As long as it's safe frame, that's fine)
+4. Now switch mode to `Create Timeline/s` and hit `Calculate`.
 5. Advance a number of times(clicking select), or let the game run for a while (click start to unpause and pause again), verify the timeline matches. (Note: Sometimes you will find an error here, like wrong initial seed)
 6. After checking the timeline, the calibration is done~
 7. Input your search parameters and find your target, advance to your target, initiate the encounter, enjoy!
