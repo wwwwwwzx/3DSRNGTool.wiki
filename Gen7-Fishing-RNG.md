@@ -23,8 +23,8 @@
 
 ## Item slots
 ### At Seafork Village
-- Bubbling: <00-79> Big Pearl <80-98> Bottle Cap <99> Gold Bottle Cap.
-- Normal: <00-59> Pearl <60-89>: Sticky Barb  <90-99>: Bottle Cap
+- Bubbling: <00-79> Big Pearl <80-98> Bottle Cap <99> Gold Bottle Cap
+- Normal: <00-59> Pearl <60-89> Sticky Barb  <90-99> Bottle Cap
 
 ## How does it work (Algorithm)
 1. As always using SFMT, should consider the player's and NPCs' blink.
@@ -40,6 +40,6 @@
 
 ## Notes
 - If you are on a Lapras, the `Consider Delay` in `RNG Info` should be `0`, otherwise it's `-2`
-- Sometimes if you fish at one spot for the first time, the `Delay` under `Bubbling` should be larger than `78`, press up arrow button of the Numericalupdown control to adjust that. (`89` for USUM, `97` for SM)
+- Sometimes if you fish at one spot for the first time, the `Delay` under `Bubbling` might be larger than `78`, press up arrow button of the Numericupdown control to adjust that. (`89` for USUM, `97` for SM). This doesn't apply to all locations, e.g. `Delay` at Seafolk Village is always 89 in USUM.
 - Some spots might have changing NPC count. For example, at Seafork Village the Pelipper will occasionally pass by.
-- ? frames in Timeline means these frames might be the late several frames of the allowed time window. It's too late and not recommended.
+- ? frames in Timeline means these frames are the latest several frames of the allowed time window. It's too late and not recommended.
