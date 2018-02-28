@@ -1,3 +1,6 @@
+## Note
+For Cutscenes Sync, make sure all your party pokemon have the maximun memory intensity.
+
 ## Data Sheet
 ### Friend Safari
 - Method : Friend Safari
