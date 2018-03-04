@@ -4,7 +4,7 @@
 - Make sure the fishing spot has bubbles.
 - RNGTool Setting: `Wild RNG` Tab => Category: `Fishing` => Location: `Seafork Village` => Check `Bubbling`
 - [Calibrate timeline](https://github.com/wwwwwwzx/3DSRNGTool/wiki/Gen7-Timeline-Calibration-(PokeCalcNTR-Only))
-- Check `UB/QR Only` (`Item only`) => Select Encounter Slot `3` ([Item Slot](https://github.com/wwwwwwzx/3DSRNGTool/blob/master/Data/FishingItemSlots.md)) => Uncheck 'Overview'
+- Check `Special Only` (`Item only`) => Select Encounter Slot `3` ([Item Slot](https://github.com/wwwwwwzx/3DSRNGTool/blob/master/Data/FishingItemSlots.md)) => Uncheck 'Overview'
 - Hit A and cast the fishing rod at the frame number under `Fishing` column (e.g. 4926)
 - Hit A and pull back the fishing rod at the frame number under `Frame` column (e.g. 5116)
 - Profit
