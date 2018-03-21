@@ -1,4 +1,4 @@
-For X, Y(1.5), Omega Ruby, Alpha Sapphire(1.4), Sun, Moon(1.2), Ultra Sun, Ultra Moon(1.1):
+For X, Y(1.5), Omega Ruby, Alpha Sapphire(1.4), Sun, Moon(1.2), Ultra Sun, Ultra Moon(1.2):
 
 ## Usage:
 - Look for your 3DS' IP using FBI/Homebrew/Luma, input your console IP address. Make sure your PC running this tool and your console are in the same network.
