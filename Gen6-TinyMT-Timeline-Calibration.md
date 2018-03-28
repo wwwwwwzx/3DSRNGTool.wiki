@@ -33,3 +33,8 @@ Sometimes TinyMT will only advance by 1, that happens when character blink twice
 Calibrating other kind of advancement is similar.
 
 If you have multiple factors, calibrate them as what you see.
+
+# Auto-Calibration Usage
+- Make sure you disabled the PSS system. The proper lower screen should be like this:  
+![](https://i.imgur.com/xtoP5Nq.png)
+- Hold left key and use `One Click` function to set breakpoint with NTR debugger.
