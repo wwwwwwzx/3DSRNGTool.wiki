@@ -22,6 +22,15 @@ For Cutscenes Sync, make sure all your party pokemon have the maximun memory int
 - Method : Instant Sync
 - Calibration : 2 x Blink(+1/+2)
 - Delay : 0
+### XY ID
+- Method : XY ID
+- Calibration : 4 x XY ID
+- Delay : 724
+### Kyogre/Groudon
+- Method : Kyogre/Groudon
+- Put number of your party Pokemon in the box near `Method`
+- Calibration : 2 x Blink(+1/+2), 1 x G/K
+- Delay : __324__
 ### Rayquaza
 - Method : Instant Sync
 - Calibration : 3 x Blink(+1/+2)
