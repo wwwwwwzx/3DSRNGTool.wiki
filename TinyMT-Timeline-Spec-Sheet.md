@@ -5,7 +5,7 @@ For Cutscenes Sync, make sure all your party pokemon have the maximun memory int
 ### Friend Safari
 - Method : Friend Safari
 - Put number of total encounter slots in the box near `Method`
-- Calibration : 1 x Blink(+1/+2) <1 x stretch>
+- Calibration : 1 x Blink(+1/+2) <1 x Fidget>
 - Adjustment: Rarely +2 advance
 - Delay : 6
 ### Portal Legends
@@ -30,7 +30,7 @@ For Cutscenes Sync, make sure all your party pokemon have the maximun memory int
 - Method : Kyogre/Groudon
 - Put number of your party Pokemon in the box near `Method`
 - Calibration : 2 x Blink(+1/+2), 1 x G/K
-- Delay : __324__
+- Delay : __324__ for Kyogre, __326__ for Groudon
 ### Rayquaza
 - Method : Instant Sync
 - Calibration : 3 x Blink(+1/+2)
@@ -42,7 +42,7 @@ For Cutscenes Sync, make sure all your party pokemon have the maximun memory int
 - Cry at target frame +0F
 ### Regi-Trio
 - Method : Cutscenes Sync
-- Calibration : 1 x Blink(+1/+2), <1 x stretch>
+- Calibration : 1 x Blink(+1/+2), <1 x Fidget>
 - Delay : Same as the `Delay` on the tool.
 - Cry at target frame +8F
 ### Kecleon/Spiritomb
@@ -51,7 +51,7 @@ For Cutscenes Sync, make sure all your party pokemon have the maximun memory int
 - Delay : 0
 ### Voltorb/Electrode
 - Method : __Instant Sync__
-- Calibration : 1 x Blink(+1/+2), <1 x stretch>
+- Calibration : 1 x Blink(+1/+2), <1 x Fidget>
 - Delay : Same as the `Delay` on the tool.
 ### Xerneas/Yveltal
 - Method : Cutscenes Sync
