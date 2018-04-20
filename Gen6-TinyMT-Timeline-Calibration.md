@@ -34,7 +34,7 @@ Sometimes TinyMT will only advance by 1, that happens when character blink twice
 ![Imgur](https://i.imgur.com/Um2Pc14.png) => ![Imgur](https://i.imgur.com/uFlo09N.png)  
 ![Imgur](https://i.imgur.com/89dmZLo.png)
 
-In the most case, there is only one advance type. You may not need the 3 extra rows of controls below, keep them disabled. If you are at a situation where there are multiple advance types like npc blinks, calibrate them as what you see. i.e. Find the first `Main RNG Frame` that is off and let the tool know.
+In the most case, there is only one advance type. You may not need the 3 extra rows of controls below, keep them disabled. If you are at a situation where there are multiple advance types like npc blinks, calibrate them as what you see. i.e. Locate all Main RNG Frames that will advance Tiny frames but are not being predicted by the TTT.
 
 # Auto-Calibration Usage
 - Make sure you disabled the PSS system. The proper lower screen should be like this:  
