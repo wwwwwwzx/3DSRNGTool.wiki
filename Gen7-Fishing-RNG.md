@@ -4,22 +4,21 @@
 - Make sure the fishing spot has bubbles.
 - RNGTool Setting: `Wild RNG` Tab => Category: `Fishing` => Location: `Seafork Village` => Check `Bubbling`
 - [Calibrate timeline](https://github.com/wwwwwwzx/3DSRNGTool/wiki/Gen7-Timeline-Calibration-(PokeCalcNTR-Only))
-- Check `Special Only` (`Item only`) => Select Encounter Slot `3` ([Item Slot](https://github.com/wwwwwwzx/3DSRNGTool/blob/master/Data/FishingItemSlots.md)) => Uncheck 'Overview'
+- Check `Special Only` (`Item only`) => Select Encounter Slot `3` ([Item Slot](https://github.com/wwwwwwzx/3DSRNGTool/blob/master/Data/FishingItemSlots.md))
 - Hit A and cast the fishing rod at the frame number under `Frame1` column (e.g. 4926)
 - Hit A and pull back the fishing rod at the frame number under `Frame2` column (e.g. 5116)
 - Profit
-![](https://i.imgur.com/sya6oS6.png)
+![](https://i.imgur.com/MpEoQ6f.png)
 
 ## For Shiny Pokemon
 ![](https://pbs.twimg.com/media/DQvzI71U8AELfxl.jpg)
 - `Wild RNG` Tab => Category: `Fishing` => Choose you location => Check `Bubbling` if the spot is bubbling
 - [Calibrate timeline](https://github.com/wwwwwwzx/3DSRNGTool/wiki/Gen7-Timeline-Calibration-(PokeCalcNTR-Only))
 - Set your filters as always => Uncheck 'Overview'
-- Choose one cyan frame without ? mark
 - Hit A and cast the fishing rod at the frame number under `Frame1` column (e.g. 10263)
 - Hit A and pull back the fishing rod at the frame number under `Frame2` column (e.g. 10570)
 - Profit
-![](https://i.imgur.com/xUBSXZZ.png)
+![](https://i.imgur.com/T1DW4O4.png)
 
 ## How does it work (Algorithm)
 1. As always using main RNG(SFMT), should consider the player's and NPCs' blink.
