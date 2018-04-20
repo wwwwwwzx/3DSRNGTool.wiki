@@ -43,7 +43,7 @@ For example, one tiny frame consists of:
 - Main RNG Frame: This tiny frame will exist between main RNG frame 867164 and 867378 shown in the PCalc.
 - Index: The frame number of TinyMT. To differetiate from main RNG, we call it index.
 - Hit: The actual frame you hit when the game starts to use the RNG value. It depends on the delay structure.
-- Enctr? : Encounter or not. `X` means encounter will fail, number is just the actual RNGed value to check against the encounter rate.
+- Enctr? : Encounter or not. `X` means encounter will fail. If it's a number, then it will success and the number is just the actual RNGed value to check against the encounter rate.
 - Slot: For friend safari, it's the slot shown on the screen before you enter the FS.
 
 ![Imgur](https://i.imgur.com/WkKO5BI.png)
