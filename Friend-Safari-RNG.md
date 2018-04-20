@@ -25,7 +25,7 @@ Here is the first HA shiny 6IVs Ditto in gen6.
 3) Calibrate and adjust your Tiny Timeline until you can trigger the right encounter at that frame.
 4) Let the game follow the timeline and hit the frame.
 
-## Hauting for a feasible initial seed
+## Haunting for a feasible initial seed
 
 Use `Friend Safari` Method in `Wild RNG` tab. Change `Filters` of your like. Choose your `Frame Range` you can wait.
 
